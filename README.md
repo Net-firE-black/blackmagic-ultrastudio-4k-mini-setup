@@ -69,3 +69,4 @@ Presets are saved locally per Windows user profile and reload the last applied f
 Blackmagic, UltraStudio, and Desktop Video are trademarks of Blackmagic Design Pty Ltd. This page describes configuration of the UltraStudio 4K Mini device on Windows and is not affiliated with or endorsed by Blackmagic Design.
 
 <!-- m:66c5ed55cf -->
+
